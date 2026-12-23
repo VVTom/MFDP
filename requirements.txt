@@ -1,0 +1,10 @@
+ipykernel
+datasets
+pyarrow
+numpy
+pandas>=2.0
+matplotlib
+seaborn
+scikit-learn
+torch
+sentence-transformers

@@ -1,12 +1,14 @@
-# --- Виртуальные окружения (Обязательно прячем!) ---
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
 .venv/
 venv/
 env/
 ENV/
-*.pyc
-__pycache__/
 
-# --- Настройки редакторов кода ---
+# IDE
 .vscode/
 .idea/
 *.suo
@@ -15,34 +17,44 @@ __pycache__/
 *.sln
 *.swp
 
-# --- Файлы данных (для ML / Data Science) ---
-# Прячем большие файлы данных, чтобы не перегружать Гитхаб
-# *.csv
-# *.json
+# Jupyter
+.ipynb_checkpoints/
 
-# *.parquet
-# *.pickle
-# *.pkl
-# *.npy
-# *.npz
+# Local experiments and archives
+/_archive/
+/_data_research/
+/03_Baseline/_workspace/
 
-# Исключение: если какой-то мелкий CSV всё-таки нужен на GitHub,
-# раскомментируйте строку ниже (уберите решетку):
-# !important_data.csv
+# Large datasets
+*.parquet
+/02_Data_Understanding/data/stockpulse_news_2022_2024.csv
 
-# --- Логи и чекпоинты моделей ---
-*.log
+# Serialized models and arrays
+*.pickle
+*.pkl
+*.npy
+*.npz
+*.joblib
+
+# Model checkpoints
 *.ckpt
 *.h5
 *.pth
+*.pt
 *.onnx
 checkpoint/
-.ipynb_checkpoints/
+checkpoints/
 
-# --- Секреты и конфиги ---
+# Logs
+*.log
+
+# Secrets
 .env
+.env.*
+!.env.example
 secret.txt
 config.json
 
-#
-_archive
+# Operating system
+.DS_Store
+Thumbs.db
